@@ -1,0 +1,40 @@
+/* =========================================================
+   PENGATURAN TEMA WARNA & FONT (MUDAH DIEDIT)
+   ========================================================= */
+:root {
+  /* Palet Warm Romantic — BACKGROUND AURORA dari file v4 (theme.css):
+     pink #FFC8DA di kiri atas, lavender #DCD0FF di kanan,
+     kuning #FFE6B8 di bawah, dasar #FFF4F7. Bukan putih polos lagi. */
+  --bg-main: #FFF4F7;
+  --bg-alt: rgba(255, 255, 255, 0.45);
+  --bg-card: #FFFFFF;
+  --glass: rgba(255, 255, 255, 0.62);
+  --glass-b: rgba(255, 255, 255, 0.85);
+  --primary: #E87A9A; /* pink dari v4, aksen tetap dipertahankan */
+  --primary-dark: #B3456A;
+  --pink: #FF8FAB;
+  --pink-light: #FFD6E0;
+  --lavender: #E6D9FF;
+  --text-main: #5C3A3A;
+  --text-muted: #8C6B6B;
+  --accent-gold: #D4AF37;
+  --border-soft: rgba(92, 58, 58, 0.12);
+  --shadow-soft: 0 10px 30px rgba(92, 58, 58, 0.08);
+  --shadow-hover: 0 16px 38px rgba(92, 58, 58, 0.14);
+
+  /* Tipografi */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-hand: 'Caveat', cursive; /* tulisan tangan untuk status kue */
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Safe Area untuk iPhone 17 (Dynamic Island) & iPad (Home Indicator) */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* Ukuran & Radius */
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --max-width: 920px;
+}

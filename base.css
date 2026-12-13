@@ -1,0 +1,189 @@
+/* =========================================================
+   RESET, TIPOGRAFI FLUID & KOMPONEN DASAR
+   ========================================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  /* BACKGROUND AURORA — persis file v4 (css/theme.css):
+     pink di kiri atas, lavender di kanan, kuning di bawah. */
+  background:
+    radial-gradient(60vmax 60vmax at 0% 0%, #FFC8DA 0, transparent 60%),
+    radial-gradient(55vmax 55vmax at 100% 20%, #DCD0FF 0, transparent 60%),
+    radial-gradient(60vmax 60vmax at 30% 100%, #FFE6B8 0, transparent 60%),
+    #FFF4F7;
+  background-attachment: fixed;
+  color: var(--text-main);
+  line-height: 1.65;
+  overflow-x: hidden;
+  padding-left: var(--safe-left);
+  padding-right: var(--safe-right);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 clamp(18px, 4vw, 36px);
+}
+
+.section {
+  padding: clamp(64px, 10vw, 110px) 0;
+}
+
+.section-alt {
+  /* Transparan supaya aurora tetap terlihat; kartu di dalamnya yang berkaca */
+  background-color: var(--bg-alt);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto clamp(36px, 6vw, 56px);
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-gold);
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 4.5vw, 2.75rem);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  font-size: clamp(0.95rem, 2vw, 1.05rem);
+}
+
+/* Tombol dengan minimum touch target 44px untuk iOS/iPadOS */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  min-width: 44px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(212, 165, 165, 0.38);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--primary);
+  color: var(--text-main);
+}
+
+.btn-outline:hover {
+  background-color: rgba(212, 165, 165, 0.14);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--text-muted);
+  text-decoration: underline;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* Animasi Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Canvas Konfeti */
+#confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 36px 20px calc(36px + var(--safe-bottom));
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  background-color: var(--bg-alt);
+  border-top: 1px solid var(--border-soft);
+}
+
+/* =========================================================
+   EMOJI MELAYANG DI BACKGROUND — love & bunga mawar
+   ========================================================= */
+.floating-emoji {
+  position: fixed; inset: 0; overflow: hidden;
+  pointer-events: none; z-index: 1;
+}
+.floating-emoji span {
+  position: absolute; bottom: -8vh; left: 0;
+  animation-name: floatEmoji; animation-timing-function: linear;
+  animation-iteration-count: infinite; will-change: transform;
+  filter: drop-shadow(0 4px 8px rgba(179, 69, 106, 0.18));
+}
+@keyframes floatEmoji {
+  0%   { transform: translate3d(0, 0, 0) rotate(-8deg); }
+  25%  { transform: translate3d(18px, -30vh, 0) rotate(8deg); }
+  50%  { transform: translate3d(-14px, -58vh, 0) rotate(-6deg); }
+  75%  { transform: translate3d(16px, -86vh, 0) rotate(10deg); }
+  100% { transform: translate3d(0, -115vh, 0) rotate(-8deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-emoji { display: none; }
+}
+/* Konten di atas lapisan emoji */
+.login-gate, .main-content { position: relative; z-index: 2; }
