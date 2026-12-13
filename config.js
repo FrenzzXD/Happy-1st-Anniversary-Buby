@@ -58,5 +58,5 @@ window.SITE_CONFIG = {
   celebrationVideoCaption: "Video kecil buat kamu. Happy anniversary yaa sayang ❤️",
 
   // Footer
-  footerText: "Dibuat pakai sepenuh hati, khusus buat kita ❤️"
+  footerText: "Special made with Love for our Anniversary❤️"
 };
