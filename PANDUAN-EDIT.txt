@@ -1,0 +1,182 @@
+============================================================
+PANDUAN SINGKAT MAINTENANCE & CUSTOMIZATION WEBSITE
+Versi gabungan: modular (patokan utama) + v4 (cake & volume)
+============================================================
+
+SUMBER FILE
+- File 1 (patokan utama): anniversary-website-modular.zip
+  Struktur modular: css/variables, base, sections, modal;
+  js/config, data, audio, gallery, interactive, cake, main;
+  fitur: 6 momen timeline, flip cards, mini quiz, bucket list,
+  synth fallback kotak musik, run.bat Control Panel.
+- File 2 (referensi): anniversary-website-v4.zip
+  Yang diambil dari sini: KUE CSS + KONTROL VOLUME.
+  - Kue: CSS 3 tingkat (bukan SVG), icing meleleh, taburan,
+    lilin garis pink/ungu/kuning, api bergoyang, cahaya hangat,
+    kue melayang, status "3 lilin menyala", lilin padam bergiliran.
+  - Volume: slider + tombol mute di widget musik, tersimpan di
+    localStorage, jeda otomatis saat tab disembunyikan.
+
+1. STRUKTUR FOLDER
+   - index.html          : Struktur halaman utama
+   - run.bat             : Control Panel untuk nyalakan/matikan server & shortcut (TANPA Python)
+   - server.ps1          : Server lokal PowerShell bawaan Windows (dipanggil run.bat)
+   - Buka-Website.url    : Shortcut langsung ke http://localhost:8000
+   - css/
+       variables.css     : Edit tema warna & font di sini (background PUTIH)
+       base.css          : Gaya dasar & tombol
+       sections.css      : Gaya Login, Counter, Timeline, Flip Cards, Quiz,
+                           Cake (v4), Volume (v4)
+       modal.css         : Gaya Popup Galeri & Surat Rahasia
+   - js/
+       config.js         : EDIT TANGGAL JADIAN, NAMA, PASSWORD, LAGU, VIDEO di sini
+                           Tanggal saat ini: 20-01-2026
+                           Lagu: Daylight - Taylor Swift
+       data.js           : EDIT FOTO, TIMELINE, ALASAN CINTA, KUIS, BUCKET LIST, SURAT
+       audio.js          : Logika pemutar musik + KONTROL VOLUME (v4)
+       gallery.js        : Logika timeline & galeri geser (swipe)
+       interactive.js    : Logika flip cards, mini quiz, bucket list
+       cake.js           : Kue CSS v4 + tiup lilin mic (RMS) + klik, konfeti, surat
+       main.js           : Koordinasi utama, login ketik + auto-format, live counter
+   - assets/
+       images/           : Foto kenangan (saat ini SVG placeholder moment-1 s.d. 6)
+                           Ganti dengan .jpg/.png/.webp asli, ubah path di js/data.js
+       audio/            : Taruh lagu Daylight - Taylor Swift dengan nama
+                           daylight-taylor-swift.mp3 di sini
+       videos/           : VIDEO PERAYAAN — taruh celebration.mp4 di sini.
+                           Muncul & diputar otomatis setelah lilin ditiup.
+                           Ubah path/judul di js/config.js -> celebrationVideo
+
+2. LOGIN
+   - Ketik tanggal jadian: 20-01-2026
+   - Bisa juga: 20012026 atau 20/01/2026 (tanda "-" otomatis muncul)
+   - Ubah tanggal di js/config.js: anniversaryDateISO & acceptedPasswords
+
+3. CARA MENJALANKAN DI KOMPUTER (WINDOWS)
+   - Ekstrak seluruh isi ZIP ke satu folder.
+   - Klik ganda `run.bat`.
+   - Pilih [1] untuk menyalakan server di latar belakang.
+   - Pilih [3] untuk membuka website di browser (atau klik `Buka-Website.url`).
+   - Masukkan tanggal: 20-01-2026
+   - Jika sudah selesai, buka lagi `run.bat` lalu pilih [2] untuk mematikan server.
+
+4. CARA HOSTING GRATIS (AGAR FITUR TIUP LILIN MIC JALAN DI IPHONE 17 & IPAD)
+   Upload seluruh isi folder `anniversary-website` (kecuali run.bat) ke:
+   - GitHub Pages (gratis, otomatis HTTPS)
+   - Netlify Drop (tinggal drag & drop folder di app.netlify.com/drop)
+   - Vercel
+
+
+5. BACKGROUND — AURORA DARI FILE v4
+   Background diambil dari anniversary-website-v4.zip (css/theme.css):
+   pink #FFC8DA (kiri atas), lavender #DCD0FF (kanan),
+   kuning #FFE6B8 (bawah), dasar #FFF4F7, background-attachment: fixed.
+   Kartu-kartu utama (login, counter, kue, video) dibuat kaca
+   (glassmorphism, blur 18-22px) supaya aurora tetap terlihat.
+   Ubah di: css/variables.css (--bg-main, --glass) dan css/base.css (body).
+
+6. VIDEO SAAT LILIN DITIUP
+   - File: assets/videos/celebration.mp4 (tidak disertakan di ZIP)
+   - Atur di js/config.js: celebrationVideo, celebrationVideoTitle,
+     celebrationVideoCaption
+   - Alur: lilin ditiup (mic / ketuk) -> konfeti -> surat rahasia
+     DAN video muncul bersamaan, lalu dicoba diputar otomatis.
+     Kalau browser menolak autoplay bersuara, ketuk tombol "Putar Video".
+   - Saat video diputar, lagu latar dijeda otomatis; saat video
+     dijeda/selesai, lagu dilanjutkan lagi.
+   - Kalau file video belum ada, bagian video disembunyikan otomatis.
+   - Format aman: .mp4 (H.264), 720p, < 20 MB.
+
+7. TAMPILAN TERBARU (13 DES 2026)
+   - Bingkai foto timeline: gaya polaroid putih + selotip kuning di atas,
+     miring bergantian, tanggal singkat (mis. 20 JAN 2027), judul tulisan
+     tangan pink, dan teks "Lihat 3 foto →". Atur di css/sections.css
+     (.memory-card.polaroid) dan js/gallery.js.
+   - Format waktu: kartu "Kita sudah bersama selama" + 6 kotak
+     Tahun/Bulan/Hari/Jam/Menit/Detik, lalu kartu total hari bersama,
+     total jam bersama, dan hitung mundur "X hari lagi menuju
+     anniversary ke-N". Semua dihitung otomatis di js/main.js dari
+     tanggal jadian di js/config.js — tidak perlu edit angka manual.
+   - Pemutar musik: pil "Jeda Lagu / Putar Lagu" dengan piringan hitam
+     berputar, pil volume dengan ikon speaker berbingkai emas dan
+     slider pink, judul lagu di bawahnya. Atur di css/sections.css
+     (.audio-widget) dan js/audio.js.
+   - Floating emoji di background: love (❤️💗💕💖) dan bunga mawar (🌹)
+     melayang naik perlahan. Atur jumlah/emoji di js/main.js
+     (initFloatingEmoji) dan animasinya di css/base.css (.floating-emoji).
+     Otomatis mati kalau perangkat mengaktifkan "kurangi gerakan".
+   - Garis timeline foto ke foto: garis putus-putus gradasi
+     pink-lavender-emas yang mengalir, titiknya lencana ❤️ / 🌹
+     bergantian dengan cincin berdenyut. Atur di css/sections.css
+     (.timeline-wrapper::before dan .timeline-dot).
+   - Hint / petunjuk di halaman login sudah dihilangkan.
+   - Album foto sekarang 5 momen: Our first meet, The official day,
+     2nd Date, Pertama kali kencan di Surabaya, Photobox (js/data.js).
+     Tanggal selain The Official Day masih contoh — ganti dengan
+     tanggal asli di js/data.js.
+   - Garis antar foto meliuk (SVG) dengan pesawat kertas yang terbang
+     mengikutinya (js/gallery.js + css/sections.css .timeline-curve).
+   - Tombol play/stop lagu: pil gradasi pink berpendar, ikon ▶/❚❚,
+     dan equalizer menari saat lagu diputar.
+   - Piringan hitam pemutar musik diganti cover album "Lover"
+     (assets/images/lover-cover.jpg), tetap bulat & berputar.
+   - Bahasa di seluruh website dibuat lebih santai / tidak formal.
+   - Playlist lagu: Daylight -> Lover -> ulang (js/config.js -> playlist).
+     Tombol ⏮ / ⏭ buat ganti lagu, cover kedua lagu sama (Lover).
+     Kontrol volume dibuat minimalis: pil tipis, slider ramping.
+   - Gambar mawar merah dari Andika dipasang di bagian hero (di bawah
+     teks pembuka, di atas counter) sebagai polaroid berselotip kuning
+     tinggal timpa kedua file itu.
+   - Playlist sekarang 3 lagu: Daylight, Lover, ILYSB (LANY).
+     Cover ILYSB: mawar merah (assets/images/ilysb-cover.jpg),
+     dari halaman https://lany.fandom.com/wiki/ILYSB
+   - Menu lagu bisa disembunyikan (tombol "⌄ Sembunyikan") dan
+     dimunculkan lagi (tombol 🎵 di pojok kanan bawah).
+     Lagunya tetap jalan, pilihannya diingat di perangkat.
+   - Album foto sudah pakai foto asli (14 foto, assets/images/album/):
+     Our first meet 2 (dimsum), The official day 3 (buket lily), 2nd Date 3,
+     Pertama kali kencan di Surabaya 3, Photobox 3.
+     Foto dikompres buat web (maks 1200px), EXIF/GPS dibuang.
+   - Foto di album bisa dilihat tampilan penuh (tombol "Lihat Penuh"
+     atau klik fotonya), geser buat ganti foto, ketuk 2x buat zoom.
+   - Fun Game diganti Panahan Hati: 10 panah, target hati bergerak,
+     poin 10/30/50/100, ada angin, skor terbaik disimpan.
+     Pengaturan di js/data.js bagian archery.
+   - Tampilan mobile diperbaiki (galeri, game, menu lagu, dll).
+   - Perbaikan: arena Panahan Hati sempat kosong karena ukuran canvas
+     diukur saat masih di balik login; sekarang diukur ulang otomatis.
+   - Emoji melayang sekarang aneka bunga (mawar, sakura, tulip,
+     matahari, daisy, sepatu, buket, lotus) + love; lencana
+     timeline juga bergantian bunga.
+   - Fun Game Panahan Hati dipindah setelah Wishlist.
+   - Ikon menu lagu tersembunyi sekarang tab setengah lingkaran
+     dempet di tepi kanan layar (not lagu + equalizer + panah).
+   - Menu lagu meluncur ke kanan saat disembunyikan dan meluncur
+     masuk dari kanan saat dimunculkan; panahnya menghadap kanan,
+     ikon tersembunyi tanpa not musik (panah + equalizer saja).
+   - Cover album berganti gambar otomatis sesuai urutan foto
+     (memudar halus, titik posisi, berhenti saat disentuh).
+   - Panahan ditingkatkan: lintasan bidik melengkung, combo,
+     hati emas x2 tiap panah ke-4, latar lebih hidup, dan
+     bekas panah sebelumnya hilang (memudar 0,7 detik).
+   - Login: tulisan "Special Invitation" dan semua petunjuk
+     password dihilangkan (subtitle, label, placeholder, pesan salah).
+   - Panahan: bunga di tanah dihilangkan; busur & panah digambar
+     ulang (kayu gradasi, tali tertarik, mata panah hati, bulu pink).
+   - Panah tab menu tersembunyi menghadap kiri lagi.
+   - Login: ada foto Bunga (assets/images/bunga-login.jpg) dan
+     kalimat "masukin passwordnya sayang".
+   - Panahan lebih mudah (target besar & lambat, angin pelan,
+     lingkaran poin besar) dan tahan buat membidik, lepas
+     buat nembak; target melambat saat ditahan.
+   - Menu musik pindah ke sebelah kiri, tab dempet tepi kiri.
+   - Perbaikan panahan mobile selalu meleset: cek kena sekarang
+     dihitung manual (aman layar retina) dan dinilai terhadap
+     posisi target saat panah dilepas.
+   - Target panahan makin cepat (dan jangkauannya melebar)
+     setiap 1 anak panah ditembakkan.
+   - Video perayaan diganti video kolase angka 1 (720x1280,
+     dikompres 2-pass, total ZIP tetap di bawah 10 MB).
+   - Performa diringankan: lagu & video tidak diunduh sebelum
+     dibutuhkan, script defer, emoji melayang dikurangi,
+     animasi berhenti saat tidak terlihat, cache Netlify (_headers).
