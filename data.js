@@ -40,10 +40,10 @@ window.SITE_DATA = {
     {
       date: "23 Januari 2026",
       title: "2nd Date",
-      shortDesc: "Kencan kedua kita. Deg-degannya masih sama, senyumnya malah makin lebar.",
+      shortDesc: "Kencan kedua kita. Deg-degannya masih sama, senyumnya malah makin lebar dan kehujanan.",
       cover: "moment-3-1.jpg",
       photos: [
-        { src: "moment-3-1.jpg", caption: "Kencan kedua yang tidak kalah manis 🌷" },
+        { src: "moment-3-1.jpg", caption: "Kencan kedua yang ngga kalah manis 🌷" },
         { src: "moment-3-2.jpg", caption: "Makan berdua, semua terasa lebih enak 🍝" },
         { src: "moment-3-3.jpg", caption: "Berharap hari itu tidak cepat selesai 🌇" }
       ]
@@ -51,7 +51,7 @@ window.SITE_DATA = {
     {
       date: "07 Februari 2026",
       title: "Pertama kali kencan di Surabaya",
-      shortDesc: "Pertama kali kencan di Surabaya. Kotanya baru, ceritanya baru, orangnya tetap kamu.",
+      shortDesc: "Pertama kali kencan di Surabaya. Panas e ora umum 🔥.",
       cover: "moment-4-1.jpg",
       photos: [
         { src: "moment-4-1.jpg", caption: "Pertama kali kencan di Surabaya 🏙️" },
