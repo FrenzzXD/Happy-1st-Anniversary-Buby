@@ -51,7 +51,7 @@ window.SITE_DATA = {
     {
       date: "07 Februari 2026",
       title: "Pertama kali kencan di Surabaya",
-      shortDesc: "Pertama kali kencan di Surabaya. Panas e ora umum 🔥.",
+      shortDesc: "Pertama kali kencan di Surabaya. Panas e ora umum🔥.",
       cover: "moment-4-1.jpg",
       photos: [
         { src: "moment-4-1.jpg", caption: "Pertama kali kencan di Surabaya 🏙️" },
