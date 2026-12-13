@@ -14,7 +14,7 @@ html {
 
 body {
   font-family: var(--font-sans);
-  /* BACKGROUND AURORA — persis file v4 (css/theme.css):
+  /* BACKGROUND AURORA — persis file v4 (theme.css):
      pink di kiri atas, lavender di kanan, kuning di bawah. */
   background:
     radial-gradient(60vmax 60vmax at 0% 0%, #FFC8DA 0, transparent 60%),

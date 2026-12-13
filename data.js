@@ -11,7 +11,7 @@ window.SITE_DATA = {
 
   // 2. Timeline Memoriam (Setiap momen tampil 1 foto terbaik, klik untuk galeri lengkap)
   // Album foto — 5 momen dari Andika.
-  // Foto asli dari Andika sudah dimasukkan ke assets/images/album/
+  // Foto asli dari Andika sudah dimasukkan ke 
   // (dikompres buat web, metadata EXIF/GPS dibuang).
   // CATATAN: hanya "The Official Day" (20 Januari 2026) yang tanggalnya
   // sudah dikonfirmasi, tanggal momen lain masih contoh.
@@ -20,54 +20,54 @@ window.SITE_DATA = {
       date: "11 Desember 2025",
       title: "Our first meet",
       shortDesc: "Pertemuan pertama kita yang kelihatannya biasa aja, eh ternyata jadi awal semuanya.",
-      cover: "assets/images/album/moment-1-2.jpg",
+      cover: "moment-1-2.jpg",
       photos: [
-        { src: "assets/images/album/moment-1-2.jpg", caption: "Pertama kali kita bertemu di sini, Immortal ✨" },
-        { src: "assets/images/album/moment-1-1.jpg", caption: "Ditemani dimsum, masih agak canggung tapi langsung nyaman ☕" }
+        { src: "moment-1-2.jpg", caption: "Pertama kali kita bertemu di sini, Immortal ✨" },
+        { src: "moment-1-1.jpg", caption: "Ditemani dimsum, masih agak canggung tapi langsung nyaman ☕" }
       ]
     },
     {
       date: "20 Januari 2026",
       title: "The official day",
       shortDesc: "Hari ini nih, 'aku' sama 'kamu' akhirnya resmi jadi 'kita'.",
-      cover: "assets/images/album/moment-2-1.jpg",
+      cover: "moment-2-1.jpg",
       photos: [
-        { src: "assets/images/album/moment-2-1.jpg", caption: "Buket lily buat Bunga, di hari resmi kita 💐" },
-        { src: "assets/images/album/moment-2-2.jpg", caption: "Tanggal yang selalu punya tempat spesial di hati 💍" },
-        { src: "assets/images/album/moment-2-3.jpg", caption: "Foto pertama kita setelah resmi jadian 📸" }
+        { src: "moment-2-1.jpg", caption: "Buket lily buat Bunga, di hari resmi kita 💐" },
+        { src: "moment-2-2.jpg", caption: "Tanggal yang selalu punya tempat spesial di hati 💍" },
+        { src: "moment-2-3.jpg", caption: "Foto pertama kita setelah resmi jadian 📸" }
       ]
     },
     {
       date: "23 Januari 2026",
       title: "2nd Date",
       shortDesc: "Kencan kedua kita. Deg-degannya masih sama, senyumnya malah makin lebar.",
-      cover: "assets/images/album/moment-3-1.jpg",
+      cover: "moment-3-1.jpg",
       photos: [
-        { src: "assets/images/album/moment-3-1.jpg", caption: "Kencan kedua yang tidak kalah manis 🌷" },
-        { src: "assets/images/album/moment-3-2.jpg", caption: "Makan berdua, semua terasa lebih enak 🍝" },
-        { src: "assets/images/album/moment-3-3.jpg", caption: "Berharap hari itu tidak cepat selesai 🌇" }
+        { src: "moment-3-1.jpg", caption: "Kencan kedua yang tidak kalah manis 🌷" },
+        { src: "moment-3-2.jpg", caption: "Makan berdua, semua terasa lebih enak 🍝" },
+        { src: "moment-3-3.jpg", caption: "Berharap hari itu tidak cepat selesai 🌇" }
       ]
     },
     {
       date: "07 Februari 2026",
       title: "Pertama kali kencan di Surabaya",
       shortDesc: "Pertama kali kencan di Surabaya. Kotanya baru, ceritanya baru, orangnya tetap kamu.",
-      cover: "assets/images/album/moment-4-1.jpg",
+      cover: "moment-4-1.jpg",
       photos: [
-        { src: "assets/images/album/moment-4-1.jpg", caption: "Pertama kali kencan di Surabaya 🏙️" },
-        { src: "assets/images/album/moment-4-2.jpg", caption: "Jalan-jalan berdua di kota orang, rasanya seperti rumah 🌆" },
-        { src: "assets/images/album/moment-4-3.jpg", caption: "Playlist favorit + cerita random sepanjang jalan 🗺️" }
+        { src: "moment-4-1.jpg", caption: "Pertama kali kencan di Surabaya 🏙️" },
+        { src: "moment-4-2.jpg", caption: "Jalan-jalan berdua di kota orang, rasanya seperti rumah 🌆" },
+        { src: "moment-4-3.jpg", caption: "Playlist favorit + cerita random sepanjang jalan 🗺️" }
       ]
     },
     {
       date: "Hari Ini & Seterusnya",
       title: "Photobox",
       shortDesc: "Pose-pose lucu, ketawa lepas, hasilnya strip foto kecil yang gemas banget.",
-      cover: "assets/images/album/moment-5-1.jpg",
+      cover: "moment-5-1.jpg",
       photos: [
-        { src: "assets/images/album/moment-5-1.jpg", caption: "Photobox pertama kita 📸" },
-        { src: "assets/images/album/moment-5-2.jpg", caption: "Pose paling lucu versi kita 😆" },
-        { src: "assets/images/album/moment-5-3.jpg", caption: "Untuk semua mimpi yang akan kita wujudkan bersama 🌟" }
+        { src: "moment-5-1.jpg", caption: "Photobox pertama kita 📸" },
+        { src: "moment-5-2.jpg", caption: "Pose paling lucu versi kita 😆" },
+        { src: "moment-5-3.jpg", caption: "Untuk semua mimpi yang akan kita wujudkan bersama 🌟" }
       ]
     }
   ],

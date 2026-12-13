@@ -41,7 +41,7 @@ window.AudioController = (() => {
     playlist =
       cfg.playlist && cfg.playlist.length
         ? cfg.playlist
-        : [{ title: cfg.musicTitle, src: cfg.musicPath, cover: "assets/images/lover-cover.jpg" }];
+        : [{ title: cfg.musicTitle, src: cfg.musicPath, cover: "lover-cover.jpg" }];
     audioEl.loop = false; // playlist yang mengatur lagu berikutnya
     // Judul & cover saja dulu; file lagunya baru diunduh saat login,
     // biar halaman awal ringan.

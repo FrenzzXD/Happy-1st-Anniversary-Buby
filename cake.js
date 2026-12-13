@@ -59,14 +59,14 @@ window.CakeController = (() => {
   }
 
   /* ---------- VIDEO PERAYAAN ----------
-     src & teks diambil dari js/config.js (celebrationVideo).
+     src & teks diambil dari config.js (celebrationVideo).
      Kalau file belum ada, blok video disembunyikan otomatis. */
   function initVideo() {
     if (!videoEl) return;
     const cfg = window.SITE_CONFIG || {};
     if (cfg.celebrationVideoTitle) videoTitle.textContent = cfg.celebrationVideoTitle;
     if (cfg.celebrationVideoCaption) videoCaption.textContent = cfg.celebrationVideoCaption;
-    videoEl.dataset.src = cfg.celebrationVideo || "assets/videos/celebration.mp4"; // dimuat nanti saat ditampilkan
+    videoEl.dataset.src = cfg.celebrationVideo || "celebration.mp4"; // dimuat nanti saat ditampilkan
 
     videoEl.addEventListener("loadedmetadata", () => {
       videoReady = true;
@@ -81,7 +81,7 @@ window.CakeController = (() => {
       videoReveal.classList.add("hidden");
       videoNote.hidden = false;
       videoNote.textContent =
-        "Videonya belum ada nih — taruh file di assets/videos/celebration.mp4, terus buka lagi halamannya yaa.";
+        "Videonya belum ada nih — taruh file di celebration.mp4, terus buka lagi halamannya yaa.";
     });
     videoEl.addEventListener("play", () => {
       // Jeda lagu latar supaya tidak bertabrakan dengan suara video

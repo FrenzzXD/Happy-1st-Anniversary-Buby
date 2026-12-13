@@ -1117,7 +1117,7 @@
 /* Piringan hitam diganti cover album "Lover" — Taylor Swift,
    tetap bulat dan berputar seperti piringan saat lagu diputar. */
 .vinyl-disc {
-  background-image: url("../assets/images/lover-cover.jpg");
+  background-image: url("../lover-cover.jpg");
   background-size: cover; background-position: center;
   border: 2px solid rgba(255, 255, 255, 0.85);
   box-shadow: 0 6px 16px rgba(179, 69, 106, 0.35);

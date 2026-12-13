@@ -28,17 +28,17 @@ window.SITE_CONFIG = {
     "Makasih yaa udah hadir dan selalu ada. Hari-hari yang tadinya biasa aja jadi jauh lebih seru gara-gara kamu. Ini cerita kecil kita, aku simpen di sini biar bisa kita buka lagi kapan pun.",
 
   // Pengaturan Lagu Latar — "Daylight" - Taylor Swift (dari file v4)
-  // File MP3 milik Andika sudah dimasukkan: assets/audio/daylight-taylor-swift.mp3
+  // File MP3 milik Andika sudah dimasukkan: daylight-taylor-swift.mp3
   // Jika file belum ada, otomatis memutar melodi kotak musik lembut!
-  musicPath: "assets/audio/daylight-taylor-swift.mp3",
+  musicPath: "daylight-taylor-swift.mp3",
   musicTitle: "♪ Daylight — Taylor Swift",
   // Playlist: lagu diputar bergantian, selesai satu lanjut berikutnya.
   // Cover Daylight & Lover sama: album "Lover".
   // Cover ILYSB: mawar merah dari halaman ILYSB di LANY Wiki (fandom).
   playlist: [
-    { title: "♪ Daylight — Taylor Swift", src: "assets/audio/daylight-taylor-swift.mp3", cover: "assets/images/lover-cover.jpg" },
-    { title: "♪ Lover — Taylor Swift", src: "assets/audio/lover-taylor-swift.mp3", cover: "assets/images/lover-cover.jpg" },
-    { title: "♪ ILYSB — LANY", src: "assets/audio/ilysb-lany.mp3", cover: "assets/images/ilysb-cover.jpg" }
+    { title: "♪ Daylight — Taylor Swift", src: "daylight-taylor-swift.mp3", cover: "lover-cover.jpg" },
+    { title: "♪ Lover — Taylor Swift", src: "lover-taylor-swift.mp3", cover: "lover-cover.jpg" },
+    { title: "♪ ILYSB — LANY", src: "ilysb-lany.mp3", cover: "ilysb-cover.jpg" }
   ],
 
   // Ambang volume tiupan mic (0-1). 0.12 = cukup sensitif.
@@ -49,11 +49,11 @@ window.SITE_CONFIG = {
   defaultVolume: 40,
 
   // VIDEO PERAYAAN — muncul & diputar otomatis setelah lilin ditiup
-  // File video milik Andika sudah dimasukkan: assets/videos/celebration.mp4
+  // File video milik Andika sudah dimasukkan: celebration.mp4
   // Kalau file diganti / dihapus,
   // bagian video disembunyikan otomatis dan website tetap jalan.
   // Format paling aman di iPhone/iPad: .mp4 (H.264), 720p, < 20 MB.
-  celebrationVideo: "assets/videos/celebration.mp4",
+  celebrationVideo: "celebration.mp4",
   celebrationVideoTitle: "🎬 Video buat kamu",
   celebrationVideoCaption: "Video kecil buat kamu. Happy anniversary yaa sayang ❤️",
 

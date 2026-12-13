@@ -14,13 +14,13 @@
   <meta name="theme-color" content="#FFF4F7" /> <!-- aurora v4 -->
 
   <!-- Modular CSS -->
-  <link rel="stylesheet" href="css/variables.css" />
-  <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/sections.css" />
-  <link rel="stylesheet" href="css/modal.css" />
+  <link rel="stylesheet" href="variables.css" />
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="sections.css" />
+  <link rel="stylesheet" href="modal.css" />
 </head>
 <body>
-  <!-- Emoji melayang di background: love & bunga mawar (diisi js/main.js) -->
+  <!-- Emoji melayang di background: love & bunga mawar (diisi main.js) -->
   <div id="floating-emoji" class="floating-emoji" aria-hidden="true"></div>
 
   <!-- Canvas Konfeti (Aktif saat lilin padam) -->
@@ -32,7 +32,7 @@
   <section id="login-gate" class="login-gate">
     <div class="login-card">
       <figure class="login-photo">
-        <img src="assets/images/bunga-login.jpg" alt="Bunga Widhya" decoding="async" />
+        <img src="bunga-login.jpg" alt="Bunga Widhya" decoding="async" />
         <span class="login-photo-heart" aria-hidden="true">💗</span>
       </figure>
       <h1 class="login-title" id="login-title">Halo, Bunga Widhya</h1>
@@ -114,7 +114,7 @@
         </div>
 
         <div class="timeline-wrapper" id="timeline-list">
-          <!-- Dirender otomatis oleh js/gallery.js dari js/data.js -->
+          <!-- Dirender otomatis oleh gallery.js dari data.js -->
         </div>
       </div>
     </section>
@@ -129,7 +129,7 @@
         </div>
 
         <div class="reasons-grid" id="reasons-grid">
-          <!-- Dirender otomatis oleh js/interactive.js -->
+          <!-- Dirender otomatis oleh interactive.js -->
         </div>
       </div>
     </section>
@@ -161,7 +161,7 @@
         </div>
 
         <div class="quiz-card archery-card reveal" id="archery-container">
-          <!-- Dirender otomatis oleh js/interactive.js -->
+          <!-- Dirender otomatis oleh interactive.js -->
         </div>
       </div>
     </section>
@@ -228,14 +228,14 @@
         </div>
 
         <!-- VIDEO PERAYAAN (Muncul setelah lilin ditiup)
-             src & judul diisi otomatis oleh js/cake.js dari
-             js/config.js -> celebrationVideo. Kalau file video
+             src & judul diisi otomatis oleh cake.js dari
+             config.js -> celebrationVideo. Kalau file video
              belum ada, blok ini disembunyikan otomatis. -->
         <div id="video-reveal" class="video-reveal hidden">
           <div class="video-card">
             <h3 id="video-title">🎬 Video buat kamu</h3>
             <p id="video-caption">Video kecil buat kamu. Happy anniversary yaa sayang ❤️</p>
-            <video id="celebration-video" controls playsinline preload="none" poster="assets/videos/celebration-poster.jpg"></video>
+            <video id="celebration-video" controls playsinline preload="none" poster="celebration-poster.jpg"></video>
             <div class="video-actions">
               <button type="button" id="btn-play-video" class="btn btn-primary">▶ Putar Videonya</button>
               <button type="button" id="btn-close-video" class="btn btn-outline">Tutup Dulu</button>
@@ -334,12 +334,12 @@
   </div>
 
   <!-- Modular JavaScript (Urutan penting: config & data dulu) -->
-  <script defer src="js/config.js"></script>
-  <script defer src="js/data.js"></script>
-  <script defer src="js/audio.js"></script>
-  <script defer src="js/gallery.js"></script>
-  <script defer src="js/interactive.js"></script>
-  <script defer src="js/cake.js"></script>
-  <script defer src="js/main.js"></script>
+  <script defer src="config.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="audio.js"></script>
+  <script defer src="gallery.js"></script>
+  <script defer src="interactive.js"></script>
+  <script defer src="cake.js"></script>
+  <script defer src="main.js"></script>
 </body>
 </html>
